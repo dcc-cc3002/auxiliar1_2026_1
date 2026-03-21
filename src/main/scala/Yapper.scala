@@ -7,6 +7,6 @@ object Yapper {
   }
 
   def say(something:String):Unit={
-
+    printl("holi :3")
   }
 }
